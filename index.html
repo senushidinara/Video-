@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NeuroAge App Demo</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(-45deg, #141e30, #243b55, #141e30, #243b55);
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease infinite;
+    color: #eee;
+    padding: 20px;
+    text-align: center;
+  }
+
+  @keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+  }
+
+  h1 {
+    font-weight: 600;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+  }
+
+  #intro {
+    font-weight: 300;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+    line-height: 1.4;
+    opacity: 0;
+    animation: fadeIn 3s forwards 1s;
+  }
+
+  video {
+    border-radius: 15px;
+    max-width: 90vw;
+    max-height: 60vh;
+    box-shadow: 0 0 40px #00adee;
+    border: 4px solid #00adee;
+    opacity: 0;
+    animation: fadeIn 3s forwards 2.5s;
+    transition: box-shadow 0.3s ease;
+  }
+
+  video:hover {
+    box-shadow: 0 0 70px #00ffff;
+    cursor: pointer;
+  }
+
+  #features {
+    margin-top: 30px;
+    max-width: 700px;
+    opacity: 0;
+    animation: slideUpFadeIn 2s forwards 5.5s;
+    text-align: left;
+  }
+
+  #features h2 {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #00adee;
+  }
+
+  #features ul {
+    list-style: none;
+    padding-left: 0;
+    line-height: 1.6;
+    font-weight: 300;
+    font-size: 1.1rem;
+  }
+
+  #features ul li::before {
+    content: "✓";
+    color: #00adee;
+    margin-right: 10px;
+    font-weight: 600;
+  }
+
+  #repoButton {
+    margin-top: 30px;
+    background: #00adee;
+    color: #222;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #00adee88;
+    transition: background 0.3s ease, color 0.3s ease;
+    opacity: 0;
+    animation: fadeIn 2s forwards 6.5s;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  #repoButton:hover {
+    background: #00ffff;
+    color: #000;
+  }
+
+  @keyframes fadeIn {
+    to {opacity: 1;}
+  }
+
+  @keyframes slideUpFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 1.8rem;
+    }
+
+    #intro {
+      font-size: 1rem;
+      max-width: 90vw;
+    }
+
+    #features ul li {
+      font-size: 1rem;
+    }
+
+    #repoButton {
+      font-size: 1rem;
+      padding: 10px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<h1>NeuroAge App Demo</h1>
+<div id="intro">
+  An innovative app leveraging neuroscience and sleep science to support healthy memory and cognition in aging populations.<br />
+  Empowering people with personalized neuroscience-driven tools to enhance memory, improve sleep quality, and promote lifelong cognitive health.
+</div>
+
+<!-- Demo Video -->
+<video controls autoplay muted loop playsinline>
+  <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm" />
+  <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+  Sorry, your browser does not support the video tag.
+</video>
+
+<section id="features">
+  <h2>Key Features</h2>
+  <ul>
+    <li>Personalized memory enhancement exercises</li>
+    <li>Sleep quality monitoring and improvement tips</li>
+    <li>Neuroscience-backed cognitive health recommendations</li>
+    <li>Intuitive, user-friendly interface with smooth transitions</li>
+    <li>Secure data privacy and offline accessibility</li>
+  </ul>
+</section>
+
+<a id="repoButton" href="https://github.com/yourusername/neuroage-demo" target="_blank" rel="noopener noreferrer">
+  View Full Project on GitHub
+</a>
+
+</body>
+</html>
